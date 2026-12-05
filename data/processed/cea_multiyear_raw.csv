@@ -13,7 +13,7 @@ month_start,year,month,days_in_month,entity_id,entity_name,entity_type,region,re
 2022-01-01,2022,1,31,gujarat,Gujarat,state_ut,Western Region,WR,10480.0,10451.0,17680.0,17680.0
 2022-01-01,2022,1,31,madhya_pradesh,Madhya Pradesh,state_ut,Western Region,WR,7761.0,7761.0,15517.0,15517.0
 2022-01-01,2022,1,31,maharashtra,Maharashtra,state_ut,Western Region,WR,14616.0,14616.0,25560.0,25542.0
-2022-01-01,2022,1,31,dnh_dd,Dadra & Nagar Haveli and Daman & Diu,state_ut,Western Region,WR,,,,
+2022-01-01,2022,1,31,dnh_dd,Dadra & Nagar Haveli and Daman & Diu,state_ut,Western Region,WR,219.0,219.0,340.0,340.0
 2022-01-01,2022,1,31,goa,Goa,state_ut,Western Region,WR,359.0,359.0,609.0,609.0
 2022-01-01,2022,1,31,western_region,Western Region,region,Western Region,WR,36468.0,36439.0,63873.0,63829.0
 2022-01-01,2022,1,31,andhra_pradesh,Andhra Pradesh,state_ut,Southern Region,SR,5547.0,5543.0,10143.0,10122.0
@@ -55,7 +55,7 @@ month_start,year,month,days_in_month,entity_id,entity_name,entity_type,region,re
 2022-02-01,2022,2,28,gujarat,Gujarat,state_ut,Western Region,WR,9757.0,9757.0,17493.0,17456.0
 2022-02-01,2022,2,28,madhya_pradesh,Madhya Pradesh,state_ut,Western Region,WR,8386.0,8386.0,15702.0,15702.0
 2022-02-01,2022,2,28,maharashtra,Maharashtra,state_ut,Western Region,WR,14385.0,14377.0,26316.0,26307.0
-2022-02-01,2022,2,28,dnh_dd,Dadra & Nagar Haveli and Daman & Diu,state_ut,Western Region,WR,,,,
+2022-02-01,2022,2,28,dnh_dd,Dadra & Nagar Haveli and Daman & Diu,state_ut,Western Region,WR,212.0,212.0,352.0,352.0
 2022-02-01,2022,2,28,goa,Goa,state_ut,Western Region,WR,333.0,333.0,625.0,625.0
 2022-02-01,2022,2,28,western_region,Western Region,region,Western Region,WR,36206.0,36197.0,64722.0,64608.0
 2022-02-01,2022,2,28,andhra_pradesh,Andhra Pradesh,state_ut,Southern Region,SR,5630.0,5559.0,11342.0,11342.0
@@ -97,7 +97,7 @@ month_start,year,month,days_in_month,entity_id,entity_name,entity_type,region,re
 2022-03-01,2022,3,31,gujarat,Gujarat,state_ut,Western Region,WR,11846.0,11845.0,19348.0,19301.0
 2022-03-01,2022,3,31,madhya_pradesh,Madhya Pradesh,state_ut,Western Region,WR,8030.0,8030.0,14257.0,14257.0
 2022-03-01,2022,3,31,maharashtra,Maharashtra,state_ut,Western Region,WR,17459.0,17454.0,28075.0,28016.0
-2022-03-01,2022,3,31,dnh_dd,Dadra & Nagar Haveli and Daman & Diu,state_ut,Western Region,WR,,,,
+2022-03-01,2022,3,31,dnh_dd,Dadra & Nagar Haveli and Daman & Diu,state_ut,Western Region,WR,233.0,233.0,366.0,365.0
 2022-03-01,2022,3,31,goa,Goa,state_ut,Western Region,WR,418.0,418.0,703.0,701.0
 2022-03-01,2022,3,31,western_region,Western Region,region,Western Region,WR,41932.0,41924.0,65433.0,65205.0
 2022-03-01,2022,3,31,andhra_pradesh,Andhra Pradesh,state_ut,Southern Region,SR,6898.0,6828.0,12551.0,12032.0
@@ -139,7 +139,7 @@ month_start,year,month,days_in_month,entity_id,entity_name,entity_type,region,re
 2022-04-01,2022,4,30,gujarat,Gujarat,state_ut,Western Region,WR,12554.0,12550.0,21464.0,21382.0
 2022-04-01,2022,4,30,madhya_pradesh,Madhya Pradesh,state_ut,Western Region,WR,8234.0,8026.0,12751.0,12592.0
 2022-04-01,2022,4,30,maharashtra,Maharashtra,state_ut,Western Region,WR,17827.0,17718.0,30935.0,28846.0
-2022-04-01,2022,4,30,dnh_dd,Dadra & Nagar Haveli and Daman & Diu,state_ut,Western Region,WR,,,,
+2022-04-01,2022,4,30,dnh_dd,Dadra & Nagar Haveli and Daman & Diu,state_ut,Western Region,WR,230.0,230.0,360.0,360.0
 2022-04-01,2022,4,30,goa,Goa,state_ut,Western Region,WR,433.0,432.0,718.0,713.0
 2022-04-01,2022,4,30,western_region,Western Region,region,Western Region,WR,43931.0,43556.0,70581.0,69350.0
 2022-04-01,2022,4,30,andhra_pradesh,Andhra Pradesh,state_ut,Southern Region,SR,6717.0,6335.0,13167.0,12293.0
@@ -181,7 +181,7 @@ month_start,year,month,days_in_month,entity_id,entity_name,entity_type,region,re
 2022-05-01,2022,5,31,gujarat,Gujarat,state_ut,Western Region,WR,13526.0,13526.0,20769.0,20769.0
 2022-05-01,2022,5,31,madhya_pradesh,Madhya Pradesh,state_ut,Western Region,WR,8212.0,8119.0,12541.0,12480.0
 2022-05-01,2022,5,31,maharashtra,Maharashtra,state_ut,Western Region,WR,17644.0,17644.0,27969.0,27969.0
-2022-05-01,2022,5,31,dnh_dd,Dadra & Nagar Haveli and Daman & Diu,state_ut,Western Region,WR,,,,
+2022-05-01,2022,5,31,dnh_dd,Dadra & Nagar Haveli and Daman & Diu,state_ut,Western Region,WR,228.0,228.0,367.0,367.0
 2022-05-01,2022,5,31,goa,Goa,state_ut,Western Region,WR,460.0,460.0,711.0,711.0
 2022-05-01,2022,5,31,western_region,Western Region,region,Western Region,WR,44125.0,44030.0,68091.0,68091.0
 2022-05-01,2022,5,31,andhra_pradesh,Andhra Pradesh,state_ut,Southern Region,SR,6054.0,6043.0,11218.0,11218.0
@@ -2183,48 +2183,48 @@ month_start,year,month,days_in_month,entity_id,entity_name,entity_type,region,re
 2026-04-01,2026,4,30,tripura,Tripura,state_ut,North-Eastern Region,NER,156.0,156.0,366.0,366.0
 2026-04-01,2026,4,30,north_eastern_region,North-Eastern Region,region,North-Eastern Region,NER,1597.0,1594.0,3752.0,3743.0
 2026-04-01,2026,4,30,all_india,All India,all_india,All India,ALL,152956.0,152742.0,256117.0,256117.0
-2026-05-01,2026,5,31,chandigarh,Chandigarh,state_ut,Northern Region,NR,,,411.0,411.0
-2026-05-01,2026,5,31,delhi,Delhi,state_ut,Northern Region,NR,,,8439.0,8439.0
-2026-05-01,2026,5,31,haryana,Haryana,state_ut,Northern Region,NR,,,13507.0,13507.0
-2026-05-01,2026,5,31,himachal_pradesh,Himachal Pradesh,state_ut,Northern Region,NR,,,1836.0,1836.0
-2026-05-01,2026,5,31,jk_ladakh,J&K and Ladakh,state_ut,Northern Region,NR,,,14268.0,14268.0
-2026-05-01,2026,5,31,punjab,Punjab,state_ut,Northern Region,NR,,,14268.0,14268.0
-2026-05-01,2026,5,31,rajasthan,Rajasthan,state_ut,Northern Region,NR,,,17333.0,17333.0
-2026-05-01,2026,5,31,uttar_pradesh,Uttar Pradesh,state_ut,Northern Region,NR,,,31824.0,31824.0
-2026-05-01,2026,5,31,uttarakhand,Uttarakhand,state_ut,Northern Region,NR,,,2982.0,2982.0
-2026-05-01,2026,5,31,northern_region,Northern Region,region,Northern Region,NR,100000.0,100000.0,87675.0,87675.0
-2026-05-01,2026,5,31,chhattisgarh,Chhattisgarh,state_ut,Western Region,WR,,,6471.0,6471.0
-2026-05-01,2026,5,31,gujarat,Gujarat,state_ut,Western Region,WR,,,26455.0,26418.0
-2026-05-01,2026,5,31,madhya_pradesh,Madhya Pradesh,state_ut,Western Region,WR,,,15519.0,15492.0
-2026-05-01,2026,5,31,maharashtra,Maharashtra,state_ut,Western Region,WR,,,32430.0,32317.0
-2026-05-01,2026,5,31,dnh_dd,Dadra & Nagar Haveli and Daman & Diu,state_ut,Western Region,WR,,,875.0,875.0
-2026-05-01,2026,5,31,goa,Goa,state_ut,Western Region,WR,,,875.0,875.0
-2026-05-01,2026,5,31,western_region,Western Region,region,Western Region,WR,100000.0,100000.0,82114.0,82000.0
-2026-05-01,2026,5,31,andhra_pradesh,Andhra Pradesh,state_ut,Southern Region,SR,,,15019.0,15014.0
-2026-05-01,2026,5,31,telangana,Telangana,state_ut,Southern Region,SR,,,12717.0,12706.0
-2026-05-01,2026,5,31,karnataka,Karnataka,state_ut,Southern Region,SR,,,17695.0,17682.0
-2026-05-01,2026,5,31,kerala,Kerala,state_ut,Southern Region,SR,,,5742.0,5742.0
-2026-05-01,2026,5,31,tamil_nadu,Tamil Nadu,state_ut,Southern Region,SR,,,19425.0,19425.0
-2026-05-01,2026,5,31,puducherry,Puducherry,state_ut,Southern Region,SR,,,577.0,577.0
-2026-05-01,2026,5,31,lakshadweep,Lakshadweep,state_ut,Southern Region,SR,,,14.0,14.0
-2026-05-01,2026,5,31,southern_region,Southern Region,region,Southern Region,SR,100000.0,10000.0,68234.0,68234.0
-2026-05-01,2026,5,31,bihar,Bihar,state_ut,Eastern Region,ER,,,8702.0,8628.0
-2026-05-01,2026,5,31,dvc,DVC,utility,Eastern Region,ER,,,3431.0,3427.0
-2026-05-01,2026,5,31,jharkhand,Jharkhand,state_ut,Eastern Region,ER,,,2589.0,2589.0
-2026-05-01,2026,5,31,odisha,Odisha,state_ut,Eastern Region,ER,,,8829.0,8823.0
-2026-05-01,2026,5,31,west_bengal,West Bengal,state_ut,Eastern Region,ER,,,13340.0,13340.0
-2026-05-01,2026,5,31,sikkim,Sikkim,state_ut,Eastern Region,ER,,,100.0,100.0
-2026-05-01,2026,5,31,andaman_nicobar,Andaman & Nicobar,state_ut,Eastern Region,ER,,,70.0,65.0
-2026-05-01,2026,5,31,eastern_region,Eastern Region,region,Eastern Region,ER,100000.0,10000.0,34908.0,34875.0
-2026-05-01,2026,5,31,arunachal_pradesh,Arunachal Pradesh,state_ut,North-Eastern Region,NER,,,184.0,184.0
-2026-05-01,2026,5,31,assam,Assam,state_ut,North-Eastern Region,NER,,,2495.0,2495.0
-2026-05-01,2026,5,31,manipur,Manipur,state_ut,North-Eastern Region,NER,,,261.0,261.0
-2026-05-01,2026,5,31,meghalaya,Meghalaya,state_ut,North-Eastern Region,NER,,,368.0,368.0
-2026-05-01,2026,5,31,mizoram,Mizoram,state_ut,North-Eastern Region,NER,,,153.0,153.0
-2026-05-01,2026,5,31,nagaland,Nagaland,state_ut,North-Eastern Region,NER,,,191.0,191.0
-2026-05-01,2026,5,31,tripura,Tripura,state_ut,North-Eastern Region,NER,,,355.0,355.0
-2026-05-01,2026,5,31,north_eastern_region,North-Eastern Region,region,North-Eastern Region,NER,,,3952.0,3952.0
-2026-05-01,2026,5,31,all_india,All India,all_india,All India,ALL,,,270832.0,270820.0
+2026-05-01,2026,5,31,chandigarh,Chandigarh,state_ut,Northern Region,NR,194.0,194.0,411.0,411.0
+2026-05-01,2026,5,31,delhi,Delhi,state_ut,Northern Region,NR,4215.0,4214.0,8439.0,8439.0
+2026-05-01,2026,5,31,haryana,Haryana,state_ut,Northern Region,NR,6964.0,6924.0,13507.0,13507.0
+2026-05-01,2026,5,31,himachal_pradesh,Himachal Pradesh,state_ut,Northern Region,NR,1070.0,1067.0,1836.0,1836.0
+2026-05-01,2026,5,31,jk_ladakh,J&K and Ladakh,state_ut,Northern Region,NR,7133.0,7106.0,14268.0,14268.0
+2026-05-01,2026,5,31,punjab,Punjab,state_ut,Northern Region,NR,7133.0,7106.0,14268.0,14268.0
+2026-05-01,2026,5,31,rajasthan,Rajasthan,state_ut,Northern Region,NR,9930.0,9930.0,17333.0,17333.0
+2026-05-01,2026,5,31,uttar_pradesh,Uttar Pradesh,state_ut,Northern Region,NR,16815.0,16808.0,31824.0,31824.0
+2026-05-01,2026,5,31,uttarakhand,Uttarakhand,state_ut,Northern Region,NR,1546.0,1544.0,2982.0,2982.0
+2026-05-01,2026,5,31,northern_region,Northern Region,region,Northern Region,NR,49650.0,49557.0,87675.0,87675.0
+2026-05-01,2026,5,31,chhattisgarh,Chhattisgarh,state_ut,Western Region,WR,4045.0,4044.0,6471.0,6471.0
+2026-05-01,2026,5,31,gujarat,Gujarat,state_ut,Western Region,WR,15518.0,15482.0,26455.0,26418.0
+2026-05-01,2026,5,31,madhya_pradesh,Madhya Pradesh,state_ut,Western Region,WR,9670.0,9643.0,15519.0,15492.0
+2026-05-01,2026,5,31,maharashtra,Maharashtra,state_ut,Western Region,WR,20236.0,20102.0,32430.0,32317.0
+2026-05-01,2026,5,31,dnh_dd,Dadra & Nagar Haveli and Daman & Diu,state_ut,Western Region,WR,535.0,535.0,875.0,875.0
+2026-05-01,2026,5,31,goa,Goa,state_ut,Western Region,WR,535.0,535.0,875.0,875.0
+2026-05-01,2026,5,31,western_region,Western Region,region,Western Region,WR,52229.0,52029.0,82114.0,82000.0
+2026-05-01,2026,5,31,andhra_pradesh,Andhra Pradesh,state_ut,Southern Region,SR,8142.0,8142.0,15019.0,15014.0
+2026-05-01,2026,5,31,telangana,Telangana,state_ut,Southern Region,SR,7319.0,7319.0,12717.0,12706.0
+2026-05-01,2026,5,31,karnataka,Karnataka,state_ut,Southern Region,SR,9199.0,9198.0,17695.0,17682.0
+2026-05-01,2026,5,31,kerala,Kerala,state_ut,Southern Region,SR,3023.0,3021.0,5742.0,5742.0
+2026-05-01,2026,5,31,tamil_nadu,Tamil Nadu,state_ut,Southern Region,SR,12411.0,12410.0,19425.0,19425.0
+2026-05-01,2026,5,31,puducherry,Puducherry,state_ut,Southern Region,SR,336.0,336.0,577.0,577.0
+2026-05-01,2026,5,31,lakshadweep,Lakshadweep,state_ut,Southern Region,SR,7.0,7.0,14.0,14.0
+2026-05-01,2026,5,31,southern_region,Southern Region,region,Southern Region,SR,40435.0,40429.0,68234.0,68234.0
+2026-05-01,2026,5,31,bihar,Bihar,state_ut,Eastern Region,ER,4523.0,4523.0,8702.0,8628.0
+2026-05-01,2026,5,31,dvc,DVC,utility,Eastern Region,ER,2098.0,2098.0,3431.0,3427.0
+2026-05-01,2026,5,31,jharkhand,Jharkhand,state_ut,Eastern Region,ER,1494.0,1494.0,2589.0,2589.0
+2026-05-01,2026,5,31,odisha,Odisha,state_ut,Eastern Region,ER,4390.0,4390.0,8829.0,8823.0
+2026-05-01,2026,5,31,west_bengal,West Bengal,state_ut,Eastern Region,ER,7130.0,7129.0,13340.0,13340.0
+2026-05-01,2026,5,31,sikkim,Sikkim,state_ut,Eastern Region,ER,43.0,43.0,100.0,100.0
+2026-05-01,2026,5,31,andaman_nicobar,Andaman & Nicobar,state_ut,Eastern Region,ER,40.0,39.0,70.0,65.0
+2026-05-01,2026,5,31,eastern_region,Eastern Region,region,Eastern Region,ER,19686.0,19683.0,34908.0,34875.0
+2026-05-01,2026,5,31,arunachal_pradesh,Arunachal Pradesh,state_ut,North-Eastern Region,NER,93.0,93.0,184.0,184.0
+2026-05-01,2026,5,31,assam,Assam,state_ut,North-Eastern Region,NER,1172.0,1171.0,2495.0,2495.0
+2026-05-01,2026,5,31,manipur,Manipur,state_ut,North-Eastern Region,NER,104.0,104.0,261.0,261.0
+2026-05-01,2026,5,31,meghalaya,Meghalaya,state_ut,North-Eastern Region,NER,182.0,182.0,368.0,368.0
+2026-05-01,2026,5,31,mizoram,Mizoram,state_ut,North-Eastern Region,NER,63.0,63.0,153.0,153.0
+2026-05-01,2026,5,31,nagaland,Nagaland,state_ut,North-Eastern Region,NER,89.0,89.0,191.0,191.0
+2026-05-01,2026,5,31,tripura,Tripura,state_ut,North-Eastern Region,NER,157.0,157.0,355.0,355.0
+2026-05-01,2026,5,31,north_eastern_region,North-Eastern Region,region,North-Eastern Region,NER,1864.0,1861.0,3952.0,3952.0
+2026-05-01,2026,5,31,all_india,All India,all_india,All India,ALL,163861.0,163561.0,270832.0,270820.0
 2026-06-01,2026,6,30,chandigarh,Chandigarh,state_ut,Northern Region,NR,214.0,214.0,456.0,456.0
 2026-06-01,2026,6,30,delhi,Delhi,state_ut,Northern Region,NR,4341.0,4340.0,8748.0,8748.0
 2026-06-01,2026,6,30,haryana,Haryana,state_ut,Northern Region,NR,7698.0,7666.0,15558.0,15558.0
